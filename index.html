@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ÉLANÉ — Zamonaviy Ayollar Modasi va Nafis Kiyimlar</title>
+  <meta name="description" content="ÉLANÉ — zamonaviy hashamat, nafis ayollik va kundalik mukammal uslub. Parij va Toshkent ilhomidagi ayollar kiyimlari, ko'ylaklar, kostyumlar va aksessuarlar onlayn butigi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- A. E'lonlar satri (Announcement Bar) -->
+  <div class="announcement-bar" id="announcementBar" role="region" aria-label="Maxsus takliflar">
+    <div class="container announcement-inner">
+      <p class="announcement-text">
+        Kuz–Qish kolleksiyasiga <strong>20% gacha chegirma</strong> <span class="divider">|</span> 700 000 so'mdan yuqori buyurtmalarga <strong>bepul yetkazib berish</strong>
+      </p>
+      <button type="button" class="announcement-close" id="closeAnnouncement" aria-label="E'lonni yopish">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- B. Premium Editorial Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button type="button" class="icon-btn mobile-menu-toggle" id="openMobileMenu" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="mobileNavDrawer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M3 7h18M3 12h14M3 17h18"/>
+        </svg>
+      </button>
+
+      <a href="#top" class="brand-logo" aria-label="ÉLANÉ bosh sahifa">ÉLANÉ</a>
+
+      <nav class="main-nav" aria-label="Asosiy navigatsiya">
+        <ul class="nav-list">
+          <li><a href="#new-arrivals" class="nav-link">Yangi kolleksiya</a></li>
+          <li><a href="#catalog" class="nav-link" data-nav-category="Barchasi">Kiyimlar</a></li>
+          <li><a href="#catalog" class="nav-link" data-nav-category="Ko'ylaklar">Ko'ylaklar</a></li>
+          <li><a href="#catalog" class="nav-link" data-nav-category="Aksessuarlar">Aksessuarlar</a></li>
+          <li><a href="#philosophy" class="nav-link">Biz haqimizda</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="headerSearchBtn" aria-label="Mahsulot qidirish">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7.5"/>
+            <path d="M20.5 20.5l-4.2-4.2"/>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn badge-btn" id="openWishlistBtn" aria-label="Sevimlilar ro'yxati">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span class="action-badge" id="wishlistBadge" aria-live="polite">0</span>
+        </button>
+
+        <button type="button" class="icon-btn badge-btn" id="openCartBtn" aria-label="Xarid savati">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 7h12l1 13H5L6 7z"/>
+            <path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span class="action-badge" id="cartBadge" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- C. Asymmetrical Editorial Hero Section -->
+    <section class="hero-section">
+      <div class="hero-backdrop-accent" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="editorial-eyebrow">KUZ / QISH 2026 — PARIJ VA TOSHKENT ILHOMI</span>
+          <h1 class="hero-title">Uslubingiz — <em>sizning hikoyangiz.</em></h1>
+          <p class="hero-subtitle">Har bir detalda nafislik. Har bir obrazda o'ziga xoslik.</p>
+          <p class="hero-description">
+            Tabiiy ipak, yumshoq jun va me'moriy bichimlar uyg'unligi. Zamonaviy ayolning ishonchi va ichki go'zalligini aks ettiruvchi kapsula kolleksiya.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary">Kolleksiyani kashf etish</a>
+            <a href="#new-arrivals" class="btn btn-outline">Yangi kelganlar</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="meta-number">100%</span>
+              <span class="meta-label">Tabiiy va nafas oluvchi matolar</span>
+            </div>
+            <div class="hero-meta-divider"></div>
+            <div class="hero-meta-item">
+              <span class="meta-number">24 soat</span>
+              <span class="meta-label">Toshkent bo'ylab tezkor yetkazish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-frame-main">
+            <img
+              src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&q=85"
+              alt="ÉLANÉ Kuz-Qish 2026 editorial kolleksiyasi"
+              class="hero-img-main"
+              loading="eager"
+            >
+          </div>
+          <div class="hero-floating-card">
+            <span class="floating-tag">Tanlangan obraz</span>
+            <p class="floating-title">«Velour» Ipak va Jun Ansambli</p>
+            <span class="floating-price">949 000 so'm</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Tanlangan Kategoriyalar (Featured Categories) -->
+    <section class="section categories-section" aria-labelledby="categoriesHeading">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">KOLLEKSIYA YO'NALISHLARI</span>
+            <h2 class="section-title" id="categoriesHeading">Tanlangan kategoriyalar</h2>
+          </div>
+          <p class="section-lead">Kundalik minimalist obrazlardan tortib kechki nafis siluetlargacha.</p>
+        </div>
+
+        <div class="categories-grid">
+          <button type="button" class="category-card reveal" data-category-card="Ko'ylaklar">
+            <div class="category-media">
+              <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80" alt="Nafis ko'ylaklar kolleksiyasi" loading="lazy">
+            </div>
+            <div class="category-overlay">
+              <span class="category-count">01 / Kolleksiya</span>
+              <h3 class="category-name">Ko'ylaklar</h3>
+              <span class="category-cta">Ko'rish &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card reveal" data-category-card="Kostyumlar">
+            <div class="category-media">
+              <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80" alt="Zamonaviy klassik kostyumlar" loading="lazy">
+            </div>
+            <div class="category-overlay">
+              <span class="category-count">02 / Kolleksiya</span>
+              <h3 class="category-name">Kostyumlar</h3>
+              <span class="category-cta">Ko'rish &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card reveal" data-category-card="Kundalik kiyimlar">
+            <div class="category-media">
+              <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=800&q=80" alt="Kundalik nafis kiyimlar" loading="lazy">
+            </div>
+            <div class="category-overlay">
+              <span class="category-count">03 / Kolleksiya</span>
+              <h3 class="category-name">Kundalik kiyimlar</h3>
+              <span class="category-cta">Ko'rish &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="category-card reveal" data-category-card="Aksessuarlar">
+            <div class="category-media">
+              <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80" alt="Charm sumkalar va aksessuarlar" loading="lazy">
+            </div>
+            <div class="category-overlay">
+              <span class="category-count">04 / Kolleksiya</span>
+              <h3 class="category-name">Aksessuarlar</h3>
+              <span class="category-cta">Ko'rish &rarr;</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Yangi Kelganlar (New Arrivals) -->
+    <section class="section new-arrivals-section" id="new-arrivals" aria-labelledby="newArrivalsHeading">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">MAVSUM YANGILIKLARI</span>
+            <h2 class="section-title" id="newArrivalsHeading">Yangi kelganlar</h2>
+          </div>
+          <a href="#catalog" class="text-link">Barcha mahsulotlarni ko'rish &rarr;</a>
+        </div>
+
+        <div class="products-grid" id="newArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- F. Interaktiv Mahsulotlar Katalogi (Interactive Product Catalog) -->
+    <section class="section catalog-section" id="catalog" aria-labelledby="catalogHeading">
+      <div class="container">
+        <div class="catalog-top reveal">
+          <div>
+            <span class="section-kicker">TO'LIQ KOLLEKSIYA</span>
+            <h2 class="section-title" id="catalogHeading">Mahsulotlar katalogi</h2>
+          </div>
+          <p class="catalog-counter" id="catalogCount" aria-live="polite">14 ta mahsulot topildi</p>
+        </div>
+
+        <!-- Filtrlar va Qidiruv Paneli -->
+        <div class="catalog-controls reveal" role="region" aria-label="Katalog filtrlari">
+          <div class="controls-row-primary">
+            <div class="search-box">
+              <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+                <circle cx="11" cy="11" r="7.5"/>
+                <path d="M20.5 20.5l-4.2-4.2"/>
+              </svg>
+              <input
+                type="search"
+                id="catalogSearchInput"
+                class="search-input"
+                placeholder="Nomi, kategoriya yoki mato bo'yicha qidirish..."
+                aria-label="Mahsulotlarni qidirish"
+              >
+            </div>
+
+            <div class="sort-box">
+              <label for="catalogSortSelect" class="sr-only">Saralash</label>
+              <select id="catalogSortSelect" class="sort-select" aria-label="Mahsulotlarni saralash">
+                <option value="newest">Saralash: Yangilari bo'yicha</option>
+                <option value="popular">Saralash: Mashhurligi bo'yicha</option>
+                <option value="price-asc">Narx: Arzondan qimmatga</option>
+                <option value="price-desc">Narx: Qimmatdan arzonga</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="controls-row-filters">
+            <!-- Kategoriya filtrlari -->
+            <div class="filter-group">
+              <span class="filter-label">Kategoriya:</span>
+              <div class="filter-pills" id="categoryFilterPills" role="group" aria-label="Kategoriya bo'yicha filtrlash">
+                <button type="button" class="pill-btn active" data-category="Barchasi">Barchasi</button>
+                <button type="button" class="pill-btn" data-category="Ko'ylaklar">Ko'ylaklar</button>
+                <button type="button" class="pill-btn" data-category="Ustki kiyimlar">Ustki kiyimlar</button>
+                <button type="button" class="pill-btn" data-category="Toplar">Toplar</button>
+                <button type="button" class="pill-btn" data-category="Shimlar">Shimlar</button>
+                <button type="button" class="pill-btn" data-category="Kostyumlar">Kostyumlar</button>
+                <button type="button" class="pill-btn" data-category="Aksessuarlar">Aksessuarlar</button>
+              </div>
+            </div>
+
+            <!-- O'lcham va Narx filtrlari -->
+            <div class="filter-subrow">
+              <div class="filter-group">
+                <span class="filter-label">O'lcham:</span>
+                <div class="filter-pills size-pills" id="sizeFilterPills" role="group" aria-label="O'lcham bo'yicha filtrlash">
+                  <button type="button" class="pill-btn active" data-size="Barchasi">Barchasi</button>
+                  <button type="button" class="pill-btn" data-size="XS">XS</button>
+                  <button type="button" class="pill-btn" data-size="S">S</button>
+                  <button type="button" class="pill-btn" data-size="M">M</button>
+                  <button type="button" class="pill-btn" data-size="L">L</button>
+                  <button type="button" class="pill-btn" data-size="XL">XL</button>
+                </div>
+              </div>
+
+              <div class="filter-group price-filter-group">
+                <label for="priceRangeInput" class="filter-label">
+                  Maksimal narx: <strong id="priceRangeValue">1 300 000 so'm</strong>
+                </label>
+                <input
+                  type="range"
+                  id="priceRangeInput"
+                  class="price-slider"
+                  min="250000"
+                  max="1300000"
+                  step="50000"
+                  value="1300000"
+                >
+              </div>
+
+              <button type="button" class="btn-clear-filters" id="clearFiltersBtn">
+                Filtrlarni tozalash
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Katalog Grid va Bo'sh holat -->
+        <div class="products-grid" id="catalogGrid"></div>
+
+        <div class="empty-catalog-state hidden" id="emptyCatalogState">
+          <div class="empty-icon-wrap">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <circle cx="11" cy="11" r="7.5"/>
+              <path d="M20.5 20.5l-4.2-4.2M8.5 11h5"/>
+            </svg>
+          </div>
+          <h3>So'rovingiz bo'yicha mahsulot topilmadi</h3>
+          <p>Tanlangan filtrlar yoki qidiruv so'ziga mos kiyimlar hozircha mavjud emas. Filtrlarni qayta tiklab ko'ring.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">Barcha mahsulotlarni ko'rsatish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Editorial Fashion Campaign -->
+    <section class="campaign-section" aria-labelledby="campaignHeading">
+      <div class="container campaign-grid">
+        <div class="campaign-media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1100&q=85"
+            alt="Oddiylikda yashiringan go'zallik — ÉLANÉ editorial kampaniyasi"
+            loading="lazy"
+          >
+        </div>
+        <div class="campaign-content reveal">
+          <span class="campaign-kicker">EDITORIAL KAMPANIYA / KAPSULA 02</span>
+          <h2 class="campaign-title" id="campaignHeading">Oddiylikda yashiringan go'zallik.</h2>
+          <p class="campaign-text">
+            Haqiqiy hashamat ortiqcha bezaklarda emas, balki matoning teriga tegishidagi mayinlikda, chiziqlarning aniqligida va vaqtdan ustun turuvchi siluetlarda namoyon bo'ladi.
+          </p>
+          <p class="campaign-text">
+            ÉLANÉ kapsula to'plami bir-biri bilan osongina uyg'unlashuvchi neytral ranglar va chuqur bordo ohanglaridan iborat.
+          </p>
+          <a href="#catalog" class="btn btn-light" id="campaignExploreBtn">Kapsula kolleksiyani ko'rish</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Eng Ko'p Sotilganlar (Best Sellers) -->
+    <section class="section bestsellers-section" id="bestsellers" aria-labelledby="bestsellersHeading">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">MIJOZLAR TANLOVI</span>
+            <h2 class="section-title" id="bestsellersHeading">Eng ko'p sotilganlar</h2>
+          </div>
+          <p class="section-lead">Mavsum davomida eng yuqori baholangan va qayta-qayta tanlangan modellar.</p>
+        </div>
+
+        <div class="products-grid" id="bestSellersGrid"></div>
+      </div>
+    </section>
+
+    <!-- I. Brend Falsafasi (Brand Philosophy) -->
+    <section class="section philosophy-section" id="philosophy" aria-labelledby="philosophyHeading">
+      <div class="container philosophy-grid">
+        <div class="philosophy-visuals reveal">
+          <div class="philosophy-img-primary">
+            <img
+              src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80"
+              alt="ÉLANÉ atelyesi va mato tanlash jarayoni"
+              loading="lazy"
+            >
+          </div>
+          <div class="philosophy-img-secondary">
+            <img
+              src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=700&q=80"
+              alt="Nafis tikuvchilik detallari"
+              loading="lazy"
+            >
+          </div>
+        </div>
+
+        <div class="philosophy-content reveal">
+          <span class="section-kicker">ÉLANÉ FALSAFASI</span>
+          <h2 class="section-title" id="philosophyHeading">Zamonaviy ayol uchun yaratilgan ongli hashamat</h2>
+          <p class="philosophy-paragraph">
+            ÉLANÉ — bu shunchaki kiyim brendi emas, balki har bir ayolning o'ziga bo'lgan ishonchi va ichki xotirjamligini madh etuvchi estetik makon. Biz tezkor moda shovqinidan voz kechib, uzoq yillar davomida o'z dolzarbligini yo'qotmaydigan me'moriy bichimlarni yaratamiz.
+          </p>
+          <p class="philosophy-paragraph">
+            Har bir kolleksiya Yevropa minimalizmi va Sharqona nafosat uyg'unligida, cheklangan miqdorda ishlab chiqariladi.
+          </p>
+
+          <div class="philosophy-pillars">
+            <div class="pillar-item">
+              <h4>Tabiiy matolar</h4>
+              <p>Ipak, merinos juni, organik paxta va nafas oluvchi viskoza tolalari.</p>
+            </div>
+            <div class="pillar-item">
+              <h4>Mukammal bichim</h4>
+              <p>Turli qomat turlariga moslashuvchi muvozanatli va qulay konstruksiya.</p>
+            </div>
+            <div class="pillar-item">
+              <h4>Barqaror nafislik</h4>
+              <p>Mavsumiy urfdan tashqarida bo'lgan klassik va zamonaviy uyg'unlik.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- J. Mijozlar Taassurotlari (Customer Testimonials — Demo/Illustrative) -->
+    <section class="section testimonials-section" aria-labelledby="testimonialsHeading">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">MIJOZLAR TAASSUROTLARI — NAMUNA SHARHLAR</span>
+            <h2 class="section-title" id="testimonialsHeading">ÉLANÉ haqida fikrlar</h2>
+          </div>
+          <p class="demo-note-badge">Portfolio namoyishi uchun illyustrativ sharhlar</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 yulduzdan 5">★★★★★</div>
+            <p class="testimonial-quote">
+              «„Aurelia“ ipak midi ko'ylagi kutganimdan ham nafisroq ekan. Matoning yengilligi va choklarning aniqligi haqiqiy lyuks darajasida. Kechki tadbirda barchaning e'tiborini tortdi.»
+            </p>
+            <div class="testimonial-author">
+              <strong>Madina</strong>
+              <span>Xarid: «Aurelia» Ipak Midi Ko'ylagi</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 yulduzdan 5">★★★★★</div>
+            <p class="testimonial-quote">
+              «Ish uchrashuvlari uchun ideal kostyum izlayotgan edim. „Siena“ ikki qismli kostyumi ham qulay, ham nihoyatda zamonaviy ko'rinadi. Toshkent bo'ylab bir kunda yetkazib berishdi.»
+            </p>
+            <div class="testimonial-author">
+              <strong>Nilufar</strong>
+              <span>Xarid: «Siena» Ikki Qismli Klassik Kostyum</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 yulduzdan 5">★★★★★</div>
+            <p class="testimonial-quote">
+              «Kuzgi kashemir sviter va keng bichimli shimlar mening sevimli kundalik obrazimga aylandi. Ranglar uyg'unligi va qadoqlash madaniyati uchun alohida rahmat.»
+            </p>
+            <div class="testimonial-author">
+              <strong>Sevara</strong>
+              <span>Xarid: «Céline» Kaşmir Aralash Sviter</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- K. Yangiliklar Obunasi (Newsletter) -->
+    <section class="section newsletter-section" aria-labelledby="newsletterHeading">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <span class="section-kicker">ÉLANÉ KLUBIGA QO'SHILING</span>
+          <h2 class="newsletter-title" id="newsletterHeading">Yangi kolleksiyalar va yopiq takliflardan birinchi bo'lib xabardor bo'ling</h2>
+          <p class="newsletter-desc">
+            Obuna bo'ling va birinchi buyurtmangiz uchun <strong>10% maxsus imtiyoz</strong> hamda mavsumiy lookbook qo'llanmasini qo'lga kiriting.
+          </p>
+
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <div class="newsletter-input-wrap">
+              <label for="newsletterEmail" class="sr-only">Elektron pochta manzilingiz</label>
+              <input
+                type="email"
+                id="newsletterEmail"
+                class="newsletter-input"
+                placeholder="Elektron pochta manzilingiz (masalan: dilnoza@mail.uz)"
+                required
+              >
+              <button type="submit" class="btn btn-primary newsletter-btn" id="newsletterSubmitBtn">
+                Obuna bo'lish
+              </button>
+            </div>
+            <p class="form-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- L. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#top" class="footer-logo">ÉLANÉ</a>
+        <p class="footer-tagline">
+          Zamonaviy ayollar modasi va nafis kundalik hashamat. Har bir detalda estetik muvozanat va yuqori sifat.
+        </p>
+        <a href="#top" class="social-link" id="instagramPlaceholderLink" aria-label="ÉLANÉ Instagram sahifasi">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+          <span>@elane.uz — Instagram</span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Navigatsiya</h3>
+        <ul class="footer-links">
+          <li><a href="#new-arrivals">Yangi kolleksiya</a></li>
+          <li><a href="#catalog" data-nav-category="Barchasi">Barcha kiyimlar</a></li>
+          <li><a href="#catalog" data-nav-category="Ko'ylaklar">Ko'ylaklar</a></li>
+          <li><a href="#catalog" data-nav-category="Kostyumlar">Kostyumlar</a></li>
+          <li><a href="#catalog" data-nav-category="Aksessuarlar">Aksessuarlar</a></li>
+          <li><a href="#philosophy">Biz haqimizda</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Mijozlarga xizmat</h3>
+        <ul class="footer-links">
+          <li><button type="button" class="footer-text-btn" id="openSizeGuideBtn">O'lchamlar jadvali (XS–XL)</button></li>
+          <li><a href="#catalog">Kolleksiya bo'yicha maslahat</a></li>
+          <li><a href="#newsletterHeading">Maxsus takliflar</a></li>
+          <li><span class="footer-static-item">14 kun ichida oson almashtirish</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Yetkazib berish va Aloqa</h3>
+        <ul class="footer-contact-list">
+          <li><strong>Toshkent bo'ylab:</strong> 24 soat ichida kuryer orqali</li>
+          <li><strong>Viloyatlar bo'ylab:</strong> 2–4 ish kuni ichida</li>
+          <li><strong>Bepul yetkazish:</strong> 700 000 so'mdan yuqori xaridlarga</li>
+          <li><strong>Telefon:</strong> <a href="tel:+998712004890">+998 71 200 48 90</a></li>
+          <li><strong>Email:</strong> <a href="mailto:info@elane.uz">info@elane.uz</a></li>
+          <li><strong>Showroom:</strong> Toshkent sh., Amir Temur shoh ko'chasi, 48</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 ÉLANÉ. Barcha huquqlar himoyalangan.</p>
+      <p class="footer-portfolio-tag">Portfolio Loyiha 02/09 — Frontend E-Commerce Namoyishi</p>
+    </div>
+  </footer>
+
+  <!-- Qoraytiruvchi fon (Backdrop) -->
+  <div class="overlay-backdrop" id="overlayBackdrop" aria-hidden="true"></div>
+
+  <!-- Mobil Navigatsiya Tortmasi (Mobile Navigation Drawer) -->
+  <aside class="side-drawer mobile-nav-drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-label="Mobil menyu" hidden>
+    <div class="drawer-header">
+      <span class="brand-logo">ÉLANÉ</span>
+      <button type="button" class="icon-btn" data-close-drawer="mobileNavDrawer" aria-label="Menyuni yopish">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-body">
+      <a href="#new-arrivals" class="mobile-nav-link" data-close-mobile>Yangi kolleksiya</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-category="Barchasi" data-close-mobile>Kiyimlar</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-category="Ko'ylaklar" data-close-mobile>Ko'ylaklar</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-category="Kostyumlar" data-close-mobile>Kostyumlar</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-category="Aksessuarlar" data-close-mobile>Aksessuarlar</a>
+      <a href="#philosophy" class="mobile-nav-link" data-close-mobile>Biz haqimizda</a>
+    </nav>
+    <div class="mobile-nav-footer">
+      <p class="mobile-nav-note">Toshkent showroom: Har kuni 10:00 – 21:00</p>
+      <a href="tel:+998712004890" class="mobile-nav-phone">+998 71 200 48 90</a>
+    </div>
+  </aside>
+
+  <!-- Sevimlilar Tortmasi (Wishlist Drawer) -->
+  <aside class="side-drawer" id="wishlistDrawer" role="dialog" aria-modal="true" aria-label="Sevimli mahsulotlar" hidden>
+    <div class="drawer-header">
+      <h2 class="drawer-title">Sevimlilar (<span id="wishlistDrawerCount">0</span>)</h2>
+      <button type="button" class="icon-btn" data-close-drawer="wishlistDrawer" aria-label="Sevimlilar oynasini yopish">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="wishlistItemsContainer"></div>
+  </aside>
+
+  <!-- Xarid Savati Tortmasi (Shopping Cart Drawer) -->
+  <aside class="side-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Xarid savati" hidden>
+    <div class="drawer-header">
+      <h2 class="drawer-title">Xarid savati (<span id="cartDrawerCount">0</span>)</h2>
+      <button type="button" class="icon-btn" data-close-drawer="cartDrawer" aria-label="Savatni yopish">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Bepul yetkazib berish ko'rsatkichi -->
+    <div class="shipping-progress-bar" id="shippingProgressWrap">
+      <p class="shipping-progress-text" id="shippingProgressText">Bepul yetkazib berish uchun yana 700 000 so'mlik xarid qiling</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="shippingProgressFill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer" id="cartDrawerFooter">
+      <div class="summary-line">
+        <span>Oraliq summa</span>
+        <span id="cartSubtotal">0 so'm</span>
+      </div>
+      <div class="summary-line">
+        <span>Yetkazib berish</span>
+        <span id="cartShipping">35 000 so'm</span>
+      </div>
+      <div class="summary-line summary-total">
+        <span>Jami to'lov</span>
+        <strong id="cartTotal">0 so'm</strong>
+      </div>
+      <button type="button" class="btn btn-primary btn-full" id="proceedCheckoutBtn">
+        Buyurtmani rasmiylashtirish
+      </button>
+    </div>
+  </aside>
+
+  <!-- Tezkor Ko'rish Modali (Quick View Modal) -->
+  <div class="modal-dialog" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" hidden>
+    <div class="modal-card quick-view-card">
+      <button type="button" class="icon-btn modal-close-btn" data-close-modal="quickViewModal" aria-label="Oynani yopish">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="qv-grid">
+        <div class="qv-media">
+          <img id="qvImage" src="" alt="">
+          <span class="product-badge hidden" id="qvBadge"></span>
+        </div>
+
+        <div class="qv-details">
+          <span class="qv-category" id="qvCategory"></span>
+          <h2 class="qv-title" id="qvTitle"></h2>
+
+          <div class="qv-price-row">
+            <span class="qv-price" id="qvPrice"></span>
+            <span class="qv-old-price hidden" id="qvOldPrice"></span>
+          </div>
+
+          <p class="qv-description" id="qvDescription"></p>
+
+          <div class="qv-option-block">
+            <div class="qv-option-header">
+              <span>O'lchamni tanlang: <strong id="qvSelectedSizeLabel">M</strong></span>
+              <button type="button" class="inline-link-btn" id="qvSizeGuideTrigger">O'lchamlar jadvali</button>
+            </div>
+            <div class="qv-sizes" id="qvSizesContainer"></div>
+          </div>
+
+          <div class="qv-option-block">
+            <span class="qv-option-label">Miqdori:</span>
+            <div class="qty-stepper">
+              <button type="button" class="qty-btn" id="qvQtyMinus" aria-label="Miqdorni kamaytirish">&minus;</button>
+              <span class="qty-val" id="qvQtyValue">1</span>
+              <button type="button" class="qty-btn" id="qvQtyPlus" aria-label="Miqdorni oshirish">+</button>
+            </div>
+          </div>
+
+          <div class="qv-actions">
+            <button type="button" class="btn btn-primary qv-add-btn" id="qvAddToCartBtn">Savatga qo'shish</button>
+            <button type="button" class="btn btn-outline qv-wish-btn" id="qvWishlistBtn" aria-label="Sevimlilarga qo'shish">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rasmiylashtirish Modali (Frontend Demo Checkout Modal) -->
+  <div class="modal-dialog" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden>
+    <div class="modal-card checkout-card">
+      <button type="button" class="icon-btn modal-close-btn" data-close-modal="checkoutModal" aria-label="Rasmiylashtirish oynasini yopish">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <!-- Demo ogohlantirish banneri -->
+      <div class="demo-disclaimer-banner" role="note">
+        <strong>Frontend Demo Rejimi:</strong> Ushbu bo'lim portfolio namoyishi uchun yaratilgan. Haqiqiy moliyaviy to'lov amalga oshirilmaydi va real buyurtma rasmiylashtirilmaydi.
+      </div>
+
+      <div id="checkoutFormView">
+        <h2 class="modal-heading" id="checkoutTitle">Buyurtmani rasmiylashtirish</h2>
+
+        <div class="checkout-layout">
+          <form class="checkout-form" id="checkoutForm" novalidate>
+            <div class="form-field">
+              <label for="custFullName">To'liq ism-sharifingiz *</label>
+              <input type="text" id="custFullName" name="fullName" placeholder="Masalan: Karimova Madina Alisherovna" required>
+              <span class="field-error" id="errFullName"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="custPhone">Telefon raqamingiz *</label>
+              <input type="tel" id="custPhone" name="phone" placeholder="+998 90 123 45 67" required>
+              <span class="field-error" id="errPhone"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="custAddress">Yetkazib berish manzili *</label>
+              <textarea id="custAddress" name="address" rows="3" placeholder="Shahar, tuman, ko'cha nomi, uy va xonadon raqami" required></textarea>
+              <span class="field-error" id="errAddress"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Demo buyurtmani tasdiqlash</button>
+          </form>
+
+          <div class="checkout-summary-box">
+            <h3>Buyurtma tarkibi</h3>
+            <ul class="checkout-items-list" id="checkoutSummaryList"></ul>
+            <div class="checkout-totals">
+              <div class="summary-line">
+                <span>Mahsulotlar:</span>
+                <span id="checkoutSubtotal">0 so'm</span>
+              </div>
+              <div class="summary-line">
+                <span>Yetkazib berish:</span>
+                <span id="checkoutShipping">0 so'm</span>
+              </div>
+              <div class="summary-line summary-total">
+                <span>Jami:</span>
+                <strong id="checkoutTotal">0 so'm</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Muvaffaqiyatli demo yakun ekrani -->
+      <div class="checkout-success-view hidden" id="checkoutSuccessView">
+        <div class="success-check-circle" aria-hidden="true">&#10003;</div>
+        <h3>Demo so'rov muvaffaqiyatli shakllantirildi</h3>
+        <p class="success-ref" id="demoOrderNumber">Namoyish raqami: #ELN-2026</p>
+        <p class="success-desc">
+          Rahmat, <strong id="successCustomerName">Mijoz</strong>! Sizning tanlovingiz namoyish rejimida qayd etildi. Eslatib o'tamiz, bu frontend portfolio loyihasi bo'lib, haqiqiy to'lov yoki yetkazib berish amalga oshirilmaydi.
+        </p>
+        <button type="button" class="btn btn-primary" id="finishDemoCheckoutBtn">Katalogga qaytish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- O'lchamlar Jadvali Modali (Size Guide Modal) -->
+  <div class="modal-dialog" id="sizeGuideModal" role="dialog" aria-modal="true" aria-labelledby="sizeGuideTitle" hidden>
+    <div class="modal-card size-guide-card">
+      <button type="button" class="icon-btn modal-close-btn" data-close-modal="sizeGuideModal" aria-label="O'lchamlar jadvalini yopish">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <span class="section-kicker">ÉLANÉ STANDARTLARI</span>
+      <h2 class="modal-heading" id="sizeGuideTitle">Ayollar kiyimlari o'lchamlar jadvali</h2>
+      <p class="size-guide-note">Barcha o'lchamlar santimetrda (sm) keltirilgan. Agar ikki o'lcham orasida ikkilansangiz, erkinroq turishi uchun kattaroq o'lchamni tanlang.</p>
+      <div class="table-scroll">
+        <table class="size-table">
+          <thead>
+            <tr>
+              <th>O'lcham</th>
+              <th>Ko'krak aylanasi</th>
+              <th>Bel aylanasi</th>
+              <th>Bo'ksa aylanasi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>XS</strong> (40)</td><td>80–84 sm</td><td>60–64 sm</td><td>86–90 sm</td></tr>
+            <tr><td><strong>S</strong> (42)</td><td>84–88 sm</td><td>64–68 sm</td><td>90–94 sm</td></tr>
+            <tr><td><strong>M</strong> (44)</td><td>88–92 sm</td><td>68–72 sm</td><td>94–98 sm</td></tr>
+            <tr><td><strong>L</strong> (46)</td><td>92–97 sm</td><td>72–77 sm</td><td>98–103 sm</td></tr>
+            <tr><td><strong>XL</strong> (48)</td><td>97–102 sm</td><td>77–82 sm</td><td>103–108 sm</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bildirishnomalar konteyneri (Toast Notifications) -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
